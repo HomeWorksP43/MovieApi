@@ -44,7 +44,15 @@
         
         <TextBlock Grid.Column="1" Grid.Row="3"  VerticalAlignment="Center" HorizontalAlignment="Center" Margin=" 0 0 0 20" x:Name="TextBlockRating">Rating</TextBlock>
         <TextBox Grid.Column="1" Grid.Row="3" Margin="10 0 0 0"  VerticalAlignment="Bottom" x:Name="TextBoxRating" IsReadOnly="True"></TextBox>
+        <Separator Grid.Column="0" Width="500" Grid.Row="4" VerticalAlignment="Top" Margin="0,10" x:Name="Separator" IsVisible="False"/>
         
+        <TextBlock Grid.Column="0" Grid.Row="4"  VerticalAlignment="Center" HorizontalAlignment="Center" Margin=" 0 0 0 20" x:Name="TextBlockAddress" IsVisible="False">Address</TextBlock>
+        <TextBox Grid.Column="0" Grid.Row="4" Margin="10 0 0 0"  VerticalAlignment="Bottom" x:Name="TextBoxAddress" IsVisible="False"></TextBox>
+        
+        <TextBlock Grid.Column="1" Grid.Row="4"  VerticalAlignment="Center" HorizontalAlignment="Center" Margin=" 0 0 0 20" x:Name="TextBlockHeader" IsVisible="False">Header</TextBlock>
+        <TextBox Grid.Column="1" Grid.Row="4" Margin="10 0 0 0"  VerticalAlignment="Bottom" x:Name="TextBoxHeader" IsVisible="False"></TextBox>
+        
+        <Button Grid.Column="1" Grid.Row="5" IsVisible="False" x:Name="ButtonSendEmail" Click="SendMailList">Send</Button>
         <Image Grid.Column="3" Grid.Row="3"  Width="500" Height="500 " x:Name="Poster"></Image>
     </Grid>
 </Window>
